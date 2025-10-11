@@ -1,0 +1,75 @@
+body {
+    background: #d0f0c0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.registration-container {
+    background-color: #ffffff;
+    margin-top: 50px;
+    width: 500px;
+    padding: 30px 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+}
+
+.form-title {
+    text-align: center;
+    color: #2e5c35;
+    margin-bottom: 25px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #365b3b;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #9fce98;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.form-input:focus {
+    border-color: #458d56;
+    box-shadow: 0 0 6px rgba(88, 166, 106, 0.4);
+    outline: none;
+}
+
+.form-input::placeholder {
+    color: #9bbb9b;
+    font-size: 14px;
+}
+
+.submit-button {
+    width: 100%;
+    background-color: #58a66a;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-button:hover {
+    background-color: #4c915c;
+    transform: translateY(-2px);
+}

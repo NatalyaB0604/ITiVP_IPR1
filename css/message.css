@@ -1,0 +1,70 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-bg {
+  background: #d0f0c0;
+}
+
+.error-bg {
+  background: #ffd2d2;
+}
+
+.success-title, .error-title {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.success-title {
+    color: #2e5c35;
+}
+
+.error-title {
+    color:#58150d
+}
+
+.message-text {
+  font-size: 16px;
+  color: #365b3b;
+  margin-bottom: 25px;
+}
+
+.error-list {
+  text-align: left;
+  color: #c0392b;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.error-list li {
+  margin-bottom: 6px;
+}
+
+.back-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #58a66a;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.back-button:hover {
+  background-color: #4c915c;
+  transform: translateY(-2px);
+}
+
+.error-button {
+  background-color: #e05b5b;
+}
+
+.error-button:hover {
+  background-color: #c94c4c;
+}
