@@ -10,7 +10,7 @@ $errors = [];
 
 if (empty($event_name)) {
     $errors[] = "Введите название мероприятия";
-} elseif (mb_strlen($event_name) < 2 || mb_strlen($event_name) > 100) {
+} elseif (strlen($event_name) < 2 || strlen($event_name) > 100) {
     $errors[] = "Название мероприятия должно быть от 2 до 100 символов";
 }
 
@@ -18,13 +18,13 @@ if (empty($participant_name)) {
     $errors[] = "Введите имя участника";
 } else {
     if (!preg_match("/^[а-яА-ЯёЁa-zA-Z\s-]+$/u", $participant_name)) {
-        $errors[] = "Имя участника должно содержать только буквы, пробелы и дефисы";
-    } elseif (mb_strlen($participant_name) < 2 || mb_strlen($participant_name) > 100) {
+        $errors[] = "Имя участника должно содержать только буквы, пробелы и дефисы.";
+    } elseif (strlen($participant_name) < 2 || strlen($participant_name) > 100) {
         $errors[] = "Имя участника должно быть от 2 до 100 символов";
     }
 }
 
-if (!empty($company) && mb_strlen($company) > 100) {
+if (!empty($company) && strlen($company) > 100) {
     $errors[] = "Название компании не должно превышать 100 символов";
 }
 
@@ -32,7 +32,7 @@ if (empty($email)) {
     $errors[] = "Введите email";
 } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     $errors[] = "Некорректный формат email";
-} elseif (mb_strlen($email) > 100) {
+} elseif (strlen($email) > 100) {
     $errors[] = "Email не должен превышать 100 символов";
 }
 ?>
