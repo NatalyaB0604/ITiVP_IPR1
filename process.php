@@ -18,7 +18,7 @@ if (empty($participant_name)) {
     $errors[] = "Введите имя участника";
 } else {
     if (!preg_match("/^[а-яА-ЯёЁa-zA-Z\s-]+$/u", $participant_name)) {
-        $errors[] = "Имя участника должно содержать только буквы, пробелы и дефисы.";
+        $errors[] = "Имя участника должно содержать только буквы, пробелы и дефисы";
     } elseif (strlen($participant_name) < 2 || strlen($participant_name) > 100) {
         $errors[] = "Имя участника должно быть от 2 до 100 символов";
     }
